@@ -34,8 +34,8 @@ function App() {
     };
   
   return (
-    <div className="min-h-screen bg-linear-to-br from-purple-600 via-blue-500 to-pink-500 flex items-center justify-center p-4">
-      <div className="w-full max-w-xl rounded-3xl bg-white p-8 shadow-2xl">
+    <div className="app-background flex min-h-screen items-center justify-center p-4">
+      <div className="relative z-10 w-full max-w-xl rounded-3xl bg-white p-8 shadow-2xl">
         <h1 className="mb-6 text-center text-4xl font-bold text-purple-700 ">
           My Tasks
         </h1>
