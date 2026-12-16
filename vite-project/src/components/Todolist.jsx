@@ -1,18 +1,18 @@
 import Todoitem from "./Todoitem";
 
-const Todolist = ({ todos,deletetodo,toggletodo }) => {
+const Todolist = ({ todos, deletetodo, toggletodo }) => {
   return (
-    <div>
+    <ul aria-label="Tasks" className="space-y-3">
       {todos.map((todo, index) => (
-        <Todoitem 
-        key={index}
-        todo={todo}
-        index={index}
-        deletetodo={deletetodo}
-        toggletodo={toggletodo}
+        <Todoitem
+          key={index}
+          todo={todo}
+          index={index}
+          deletetodo={deletetodo}
+          toggletodo={toggletodo}
         />
       ))}
-    </div>
+    </ul>
   );
 };
 

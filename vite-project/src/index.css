@@ -1,9 +1,12 @@
 @import "tailwindcss";
 
 .app-background {
-  position: relative;
-  isolation: isolate;
-  overflow: hidden;
+  display: grid;
+  min-height: 100vh;
+  min-height: 100dvh;
+  box-sizing: border-box;
+  place-items: center;
+  padding: 1.25rem 1rem;
   background:
     radial-gradient(ellipse at 12% 12%, rgb(255 255 255 / 38%), transparent 30%),
     radial-gradient(ellipse at 88% 18%, rgb(103 232 249 / 32%), transparent 28%),
@@ -11,27 +14,8 @@
     linear-gradient(135deg, #312e81 0%, #6d28d9 42%, #a21caf 72%, #db2777 100%);
 }
 
-.app-background::before,
-.app-background::after {
-  position: absolute;
-  z-index: -1;
-  width: 24rem;
-  aspect-ratio: 1;
-  border-radius: 50%;
-  content: "";
-  filter: blur(2px);
-  pointer-events: none;
-}
-
-.app-background::before {
-  top: -12rem;
-  right: 12%;
-  background: radial-gradient(circle, rgb(196 181 253 / 38%), transparent 68%);
-}
-
-.app-background::after {
-  bottom: -14rem;
-  left: 4%;
-  width: 30rem;
-  background: radial-gradient(circle, rgb(34 211 238 / 30%), transparent 68%);
+@media (min-width: 640px) {
+  .app-background {
+    padding: 2rem 1.5rem;
+  }
 }
